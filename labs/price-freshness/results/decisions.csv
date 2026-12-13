@@ -1,0 +1,7 @@
+clock_s,updated_s,age_s,limit_s,decision
+1000,,,60,missing
+1000,1001,,60,future
+1000,1000,0,60,within limit
+1000,941,59,60,within limit
+1000,940,60,60,within limit
+1000,939,61,60,too old

@@ -1,0 +1,30 @@
+# Local environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local drafts, private work and credentials
+scratch/
+sandbox/
+private/
+.env
+.env.*
+*.pem
+*.key
+keystore/
+secrets/
+*.log
+
+# Local Solidity build and run artifacts
+out/
+cache/
+broadcast/
+node_modules/

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="458" viewBox="0 0 1100 458" role="img" aria-labelledby="title desc">
+<title id="title">Ten units split between three equal shares</title>
+<desc id="desc">Each turn pays one share. Payouts are three, three and four. The remaining balance falls from ten to seven to four to zero.</desc>
+<rect width="1100" height="458" rx="16" fill="#0b2032"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="46" y="46" text-anchor="start" font-size="16" font-weight="700" fill="#58e0c2" letter-spacing="2">01    /    VAULT ACCOUNTING</text>
+<text x="46" y="99" text-anchor="start" font-size="41" font-weight="700" fill="#f5f9fc" letter-spacing="0">Ten units, three equal shares</text>
+<text x="46" y="140" text-anchor="start" font-size="21" font-weight="400" fill="#bcd1df" letter-spacing="0">Each holder redeems one share. The pool rounds down and recalculates after each turn.</text>
+<text x="46" y="200" text-anchor="start" font-size="16" font-weight="700" fill="#bcd1df" letter-spacing="1.4">TURN</text>
+<text x="175" y="200" text-anchor="start" font-size="16" font-weight="700" fill="#bcd1df" letter-spacing="1.4">UNITS ÷ SHARES</text>
+<text x="425" y="200" text-anchor="start" font-size="16" font-weight="700" fill="#bcd1df" letter-spacing="1.4">PAYOUT</text>
+<text x="799" y="200" text-anchor="end" font-size="16" font-weight="700" fill="#bcd1df" letter-spacing="1.4">PAID</text>
+<text x="1047" y="200" text-anchor="end" font-size="16" font-weight="700" fill="#bcd1df" letter-spacing="1.4">LEFT IN POOL</text>
+<path d="M46 215 H1052" stroke="#2b4558" stroke-width="1.5"/>
+<text x="46" y="260" text-anchor="start" font-size="24" font-weight="700" fill="#f5f9fc" letter-spacing="0">First</text>
+<text x="175" y="260" text-anchor="start" font-size="26" font-weight="400" fill="#f5f9fc" letter-spacing="0">10 ÷ 3</text>
+<rect x="425" y="232" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="457" y="260" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="498" y="232" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="530" y="260" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="571" y="232" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="603" y="260" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<text x="799" y="261" text-anchor="end" font-size="28" font-weight="700" fill="#58e0c2" letter-spacing="0">3</text>
+<text x="1047" y="261" text-anchor="end" font-size="28" font-weight="700" fill="#f5f9fc" letter-spacing="0">7</text>
+<path d="M46 290 H1052" stroke="#2b4558" stroke-width="1.5"/>
+<text x="46" y="335" text-anchor="start" font-size="24" font-weight="700" fill="#f5f9fc" letter-spacing="0">Second</text>
+<text x="175" y="335" text-anchor="start" font-size="26" font-weight="400" fill="#f5f9fc" letter-spacing="0">7 ÷ 2</text>
+<rect x="425" y="307" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="457" y="335" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="498" y="307" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="530" y="335" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="571" y="307" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="603" y="335" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<text x="799" y="336" text-anchor="end" font-size="28" font-weight="700" fill="#58e0c2" letter-spacing="0">3</text>
+<text x="1047" y="336" text-anchor="end" font-size="28" font-weight="700" fill="#f5f9fc" letter-spacing="0">4</text>
+<path d="M46 365 H1052" stroke="#2b4558" stroke-width="1.5"/>
+<text x="46" y="410" text-anchor="start" font-size="24" font-weight="700" fill="#f5f9fc" letter-spacing="0">Last</text>
+<text x="175" y="410" text-anchor="start" font-size="26" font-weight="400" fill="#f5f9fc" letter-spacing="0">4 ÷ 1</text>
+<rect x="425" y="382" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="457" y="410" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="498" y="382" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="530" y="410" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="571" y="382" width="64" height="40" rx="6" fill="#58e0c2"/>
+<text x="603" y="410" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<rect x="644" y="382" width="64" height="40" rx="6" fill="#ffc16b"/>
+<text x="676" y="410" text-anchor="middle" font-size="23" font-weight="700" fill="#0b2032" letter-spacing="0">1</text>
+<text x="799" y="411" text-anchor="end" font-size="28" font-weight="700" fill="#ffc16b" letter-spacing="0">4</text>
+<text x="1047" y="411" text-anchor="end" font-size="28" font-weight="700" fill="#f5f9fc" letter-spacing="0">0</text>
+</g>
+</svg>
